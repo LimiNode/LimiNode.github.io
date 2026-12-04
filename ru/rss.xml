@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Журнал — LimiNode Lab</title>
+    <link>https://liminode.github.io/ru/journal/</link>
+    <description>Статьи LimiNode Lab о программировании, искусственном интеллекте, технологиях, философии, экспериментах и опыте независимой разработки.</description>
+    <language>ru</language>
+    <atom:link href="https://liminode.github.io/ru/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Как оформить аватарку и шапку для соцсетей: немного науки и практики</title>
+      <link>https://liminode.github.io/ru/journal/avatar-and-banner/</link>
+      <guid isPermaLink="true">https://liminode.github.io/ru/journal/avatar-and-banner/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Что можно узнать из исследований визуального восприятия и как применить это при оформлении собственного профиля.</description>
+    </item>
+    <item>
+      <title>Когда вопрос не имеет смысла: четырёхзначная логика Onto4</title>
+      <link>https://liminode.github.io/ru/journal/onto4-logic/</link>
+      <guid isPermaLink="true">https://liminode.github.io/ru/journal/onto4-logic/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Как вопросы получают смысл: философская мотивация Onto4, контекстная интерпретация, четыре вердикта и исследование формализации рассуждений для ИИ.</description>
+    </item>
+    <item>
+      <title>Qwen3-TTS: возможности и подводные камни локального синтеза речи</title>
+      <link>https://liminode.github.io/ru/journal/qwen3-tts-research/</link>
+      <guid isPermaLink="true">https://liminode.github.io/ru/journal/qwen3-tts-research/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Обзор Qwen3-TTS для локального синтеза русской речи: сравнение TTS-моделей, клонирование голоса, интеграция с C++, CUDA Graphs, ударения и исследование стабильности генерации.</description>
+    </item>
+  </channel>
+</rss>

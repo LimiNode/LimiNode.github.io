@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-11-27",
+  "content": "The payload is the exact public address string; no redirect or generator URL.",
+  "items": [
+    {
+      "id": "bitcoin",
+      "payload": "bc1qcsszmn5j9up53ewkwt83qpxdfw34vx2myw9sjg",
+      "payloadSha256": "93a8cc1accde175fd1f8432899091bf5150933eeaef8c31a27570ba9abaef066",
+      "svgSha256": "a2a68483fa31016cc68c397d84079617381a861d43be2958c686275f7a1a26c9",
+      "file": "/donations/bitcoin.svg",
+      "format": "SVG",
+      "errorCorrection": "H",
+      "marginModules": 4,
+      "networkIcon": "/assets/crypto-icons/bitcoin.svg"
+    },
+    {
+      "id": "ethereum",
+      "payload": "0x3f6673fa5a1a9467CE5829096ba786fD34694f56",
+      "payloadSha256": "bea11e5a4e4bdfbff6bb5865dc6336c2d23ac589b1f4dd6de11c37b1c9897c68",
+      "svgSha256": "533f4fa48180fed8fafb51464fb9ed1e7e788ee3d74f65f255fd40d650539889",
+      "file": "/donations/ethereum.svg",
+      "format": "SVG",
+      "errorCorrection": "H",
+      "marginModules": 4,
+      "networkIcon": "/assets/crypto-icons/ethereum.svg"
+    },
+    {
+      "id": "tron-gasfree",
+      "payload": "THEV6ekK83NatQtT7P3HTTyFJT6YtpLuQh",
+      "payloadSha256": "d9d8658683844c173a4d638072174cad9c7a58e95c5121c776790fdeda0c3101",
+      "svgSha256": "dd275adad5c9b7cc442d30b7291920c900a77e6421ae775f2cf6a385f65de7d9",
+      "file": "/donations/tron-gasfree.svg",
+      "format": "SVG",
+      "errorCorrection": "H",
+      "marginModules": 4,
+      "networkIcon": "/assets/crypto-icons/tron.svg"
+    },
+    {
+      "id": "tron-standard",
+      "payload": "TTdNRxAVxzJmKaECMm86xZ42fmCbS9XVTt",
+      "payloadSha256": "a927fff2e63946040dd138776aa2f0f1d9799ca14c72f4b7df668988bc5b8679",
+      "svgSha256": "4102aab0fb58e01412e4b3548a137e73b8d976ba038a38678400c48076b64ebf",
+      "file": "/donations/tron-standard.svg",
+      "format": "SVG",
+      "errorCorrection": "H",
+      "marginModules": 4,
+      "networkIcon": "/assets/crypto-icons/tron.svg"
+    },
+    {
+      "id": "monero",
+      "payload": "88d59rvecHJKF6CY2WFZUv8nsxVDhiquzMdBdKqMr1rWJaXJvqkCxaZN3FzLKyWS94LVU46wqcnzi7FVhx2386eKQzMSGzW",
+      "payloadSha256": "2a1dfb490499bd6b02dbcb3b1ec7fd6407fb6e959b16e6361cd2cfbc2c4a4507",
+      "svgSha256": "e48100a0f8b23d4c025db62c851f7a4e817ebd4e085214ab203448f071387e9b",
+      "file": "/donations/monero.svg",
+      "format": "SVG",
+      "errorCorrection": "H",
+      "marginModules": 4,
+      "networkIcon": "/assets/crypto-icons/monero.svg"
+    }
+  ]
+}

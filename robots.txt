@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://liminode.github.io/sitemap.xml

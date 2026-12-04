@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1152" viewBox="0 0 2048 1152" role="img" aria-labelledby="title desc">
+  <title id="title">YouTube banner safe area</title>
+  <desc id="desc">Minimum upload size: 2048 by 1152 pixels. The centered safe area for text and logos is 1235 by 338 pixels at this size. Recommended upload size: 2560 by 1440 pixels.</desc>
+  <rect width="2048" height="1152" fill="#fff5e2"/>
+  <g fill="none" stroke="#344e52" stroke-width="3">
+    <rect x="38" y="38" width="1972" height="1076" rx="8"/>
+    <path d="M1024 190V962M160 576H1888" stroke-dasharray="12 12" opacity=".28"/>
+    <rect x="406.5" y="407" width="1235" height="338" fill="#d4e4dd"/>
+    <path d="M406.5 370V340H1641.5V370M370 407H340V745H370"/>
+  </g>
+  <g fill="#263e43" text-anchor="middle" font-family="Arial, sans-serif">
+    <text x="1024" y="150" font-size="52" font-weight="700">YouTube · 2048 × 1152 px</text>
+    <text x="1024" y="221" font-size="34">Minimum upload / Минимальный размер</text>
+    <text x="1024" y="318" font-size="36">1235 px</text>
+    <text x="1024" y="551" font-size="46" font-weight="700">Text &amp; logos / Текст и логотип</text>
+    <text x="1024" y="620" font-size="36">1235 × 338 px</text>
+    <text x="290" y="590" font-size="34" transform="rotate(-90 290 590)">338 px</text>
+    <text x="1024" y="910" font-size="36">Keep key content inside the central area</text>
+    <text x="1024" y="966" font-size="34">Ключевое содержание — в центральной области</text>
+    <text x="1024" y="1050" font-size="30">Recommended upload / Рекомендуемый размер: 2560 × 1440 px</text>
+  </g>
+</svg>

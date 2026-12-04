@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1024"
+   height="1024"
+   viewBox="0 0 1024 1024"
+   role="img"
+   aria-label="LimiNode Lab Telegram logo, a gear with code brackets, LimiNode and Lab on blueprint background"
+   version="1.1"
+   id="svg12"
+   sodipodi:docname="liminode-brand-mark.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   inkscape:export-filename="liminode-lab-youtube-icon.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <sodipodi:namedview
+     id="namedview12"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.39118749"
+     inkscape:cx="-695.31876"
+     inkscape:cy="394.95128"
+     inkscape:window-width="2560"
+     inkscape:window-height="1351"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg12" />
+  <title
+     id="title1">LimiNode Lab — Telegram channel icon</title>
+  <desc
+     id="desc1">Editable vector artwork with a centered continuous 12-tooth gear, cream and copper typography, top and lower horizontal accent strokes, dark blue blueprint grid and circular border. Designed for Telegram's circular avatar crop.</desc>
+  <defs
+     id="defs3">
+    <radialGradient
+       id="navy"
+       cx="50%"
+       cy="46%"
+       r="65%">
+      <stop
+         offset="0"
+         stop-color="#214350"
+         id="stop1"
+         style="stop-color:#234553;stop-opacity:1;" />
+      <stop
+         offset="65%"
+         stop-color="#163541"
+         id="stop2" />
+      <stop
+         offset="100%"
+         stop-color="#0E2835"
+         id="stop3" />
+    </radialGradient>
+    <pattern
+       id="grid"
+       width="64"
+       height="64"
+       patternUnits="userSpaceOnUse">
+      <path
+         d="M 64 0 H 0 V 64"
+         fill="none"
+         stroke="#8AA2A3"
+         stroke-width="6.0"
+         opacity="0.2"
+         id="path3" />
+    </pattern>
+    <clipPath
+       id="circleCrop">
+      <circle
+         cx="512"
+         cy="512"
+         r="512"
+         id="circle3" />
+    </clipPath>
+  </defs>
+  <g
+     id="brand-mark"
+     fill="none"
+     transform="matrix(3.8899259,0,0,3.8899259,-1479.6002,-627.79073)">
+    <path
+       id="gear-12-teeth"
+       d="m 492.35207,191.98362 6.52995,-23.67934 h 26.21443 l 6.52994,23.67934 13.86905,3.71686 17.496,-17.24284 22.70222,13.10721 -6.18453,23.7728 10.15336,10.15336 23.7728,-6.18453 13.10721,22.70222 -17.24284,17.496 3.71686,13.86905 23.67934,6.52994 v 26.21443 l -23.67934,6.52995 -3.71686,13.86904 17.24284,17.49601 -13.10721,22.70221 -23.7728,-6.18452 -10.15336,10.15336 6.18453,23.7728 -22.70222,13.10721 -17.496,-17.24285 -13.86905,3.71687 -6.52994,23.67934 h -26.21443 l -6.52995,-23.67934 -13.86904,-3.71687 -17.49601,17.24285 -22.70221,-13.10721 6.18452,-23.7728 -10.15336,-10.15336 -23.7728,6.18452 -13.10721,-22.70221 17.24285,-17.49601 -3.71687,-13.86904 -23.67934,-6.52995 v -26.21443 l 23.67934,-6.52994 3.71687,-13.86905 -17.24285,-17.496 13.10721,-22.70222 23.7728,6.18453 10.15336,-10.15336 -6.18452,-23.7728 22.70221,-13.10721 17.49601,17.24284 z m 89.4319,101.02729 a 69.794736,69.794736 0 1 0 -139.58947,0 69.794736,69.794736 0 1 0 139.58947,0 z"
+       fill="#f4e2be"
+       fill-rule="evenodd"
+       style="stroke-width:1.18296" />
+    <g
+       id="code-symbol"
+       stroke="#f4e2be"
+       stroke-width="5.2"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       style="display:inline"
+       transform="matrix(1.1829616,0,0,1.1829616,511.98923,293.01091)"
+       fill="none">
+      <path
+         d="m -40,-26 h 14 l 9.029437,9.029437"
+         id="path1" />
+      <path
+         d="m -40,26 h 14 l 9.029437,-9.029437"
+         id="path2" />
+      <path
+         d="m -47,0 h 23"
+         id="path5" />
+      <path
+         d="M 40,-26 H 26 l -9.029437,9.029437"
+         id="path6" />
+      <path
+         d="M 40,26 H 26 l -9.029437,-9.029437"
+         id="path7" />
+      <path
+         d="M 47,0 H 24"
+         id="path8" />
+      <circle
+         cx="-40"
+         cy="-26"
+         r="5.5999999"
+         fill="#f4e2be"
+         stroke="none"
+         id="circle8" />
+      <circle
+         cx="-47"
+         cy="0"
+         r="5.5999999"
+         fill="#f4e2be"
+         stroke="none"
+         id="circle9" />
+      <circle
+         cx="-40"
+         cy="26"
+         r="5.5999999"
+         fill="#f4e2be"
+         stroke="none"
+         id="circle10" />
+      <circle
+         cx="40"
+         cy="-26"
+         r="5.5999999"
+         fill="#f4e2be"
+         stroke="none"
+         id="circle11" />
+      <circle
+         cx="47"
+         cy="0"
+         r="5.5999999"
+         fill="#f4e2be"
+         stroke="none"
+         id="circle12" />
+      <circle
+         cx="40"
+         cy="26"
+         r="5.5999999"
+         fill="#f4e2be"
+         stroke="none"
+         id="circle13" />
+      <circle
+         cx="0"
+         cy="0"
+         r="24"
+         stroke-width="5.8"
+         id="circle14" />
+      <path
+         d="M 9,-11 H -9 L 1,0 -9,11 H 9"
+         stroke-width="5.4"
+         id="path14" />
+    </g>
+  </g>
+  <metadata
+     id="metadata12">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>LimiNode Lab — Telegram channel icon</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>
