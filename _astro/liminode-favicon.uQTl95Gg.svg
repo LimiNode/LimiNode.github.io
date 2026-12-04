@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" style="color:#293b40"><style>@media(prefers-color-scheme:dark){svg{color:#f4e2be!important}}</style><g
+     id="brand-mark"
+     fill="none"
+     transform="matrix(3.8899259,0,0,3.8899259,-1479.6002,-627.79073)">
+    <path
+       id="gear-12-teeth"
+       d="m 492.35207,191.98362 6.52995,-23.67934 h 26.21443 l 6.52994,23.67934 13.86905,3.71686 17.496,-17.24284 22.70222,13.10721 -6.18453,23.7728 10.15336,10.15336 23.7728,-6.18453 13.10721,22.70222 -17.24284,17.496 3.71686,13.86905 23.67934,6.52994 v 26.21443 l -23.67934,6.52995 -3.71686,13.86904 17.24284,17.49601 -13.10721,22.70221 -23.7728,-6.18452 -10.15336,10.15336 6.18453,23.7728 -22.70222,13.10721 -17.496,-17.24285 -13.86905,3.71687 -6.52994,23.67934 h -26.21443 l -6.52995,-23.67934 -13.86904,-3.71687 -17.49601,17.24285 -22.70221,-13.10721 6.18452,-23.7728 -10.15336,-10.15336 -23.7728,6.18452 -13.10721,-22.70221 17.24285,-17.49601 -3.71687,-13.86904 -23.67934,-6.52995 v -26.21443 l 23.67934,-6.52994 3.71687,-13.86905 -17.24285,-17.496 13.10721,-22.70222 23.7728,6.18453 10.15336,-10.15336 -6.18452,-23.7728 22.70221,-13.10721 17.49601,17.24284 z m 89.4319,101.02729 a 69.794736,69.794736 0 1 0 -139.58947,0 69.794736,69.794736 0 1 0 139.58947,0 z"
+       fill="currentColor"
+       fill-rule="evenodd"
+       style="stroke-width:1.18296" />
+    <g
+       id="code-symbol"
+       stroke="currentColor"
+       stroke-width="5.2"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       style="display:inline"
+       transform="matrix(1.1829616,0,0,1.1829616,511.98923,293.01091)"
+       fill="none">
+      <path
+         d="m -40,-26 h 14 l 9.029437,9.029437"
+         id="path1" />
+      <path
+         d="m -40,26 h 14 l 9.029437,-9.029437"
+         id="path2" />
+      <path
+         d="m -47,0 h 23"
+         id="path5" />
+      <path
+         d="M 40,-26 H 26 l -9.029437,9.029437"
+         id="path6" />
+      <path
+         d="M 40,26 H 26 l -9.029437,-9.029437"
+         id="path7" />
+      <path
+         d="M 47,0 H 24"
+         id="path8" />
+      <circle
+         cx="-40"
+         cy="-26"
+         r="5.5999999"
+         fill="currentColor"
+         stroke="none"
+         id="circle8" />
+      <circle
+         cx="-47"
+         cy="0"
+         r="5.5999999"
+         fill="currentColor"
+         stroke="none"
+         id="circle9" />
+      <circle
+         cx="-40"
+         cy="26"
+         r="5.5999999"
+         fill="currentColor"
+         stroke="none"
+         id="circle10" />
+      <circle
+         cx="40"
+         cy="-26"
+         r="5.5999999"
+         fill="currentColor"
+         stroke="none"
+         id="circle11" />
+      <circle
+         cx="47"
+         cy="0"
+         r="5.5999999"
+         fill="currentColor"
+         stroke="none"
+         id="circle12" />
+      <circle
+         cx="40"
+         cy="26"
+         r="5.5999999"
+         fill="currentColor"
+         stroke="none"
+         id="circle13" />
+      <circle
+         cx="0"
+         cy="0"
+         r="24"
+         stroke-width="5.8"
+         id="circle14" />
+      <path
+         d="M 9,-11 H -9 L 1,0 -9,11 H 9"
+         stroke-width="5.4"
+         id="path14" />
+    </g>
+  </g></svg>
