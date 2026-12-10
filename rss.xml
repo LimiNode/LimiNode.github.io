@@ -3,7 +3,7 @@
   <channel>
     <title>Lab Journal — LimiNode Lab</title>
     <link>https://liminode.github.io/journal/</link>
-    <description>Articles from LimiNode Lab on programming, artificial intelligence, technology, philosophy, experiments, and independent development.</description>
+    <description>LimiNode Lab articles on programming, artificial intelligence, technology, and philosophy. Research, experiments, and development insights.</description>
     <language>en</language>
     <atom:link href="https://liminode.github.io/rss.xml" rel="self" type="application/rss+xml"/>
     <item>

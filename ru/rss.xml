@@ -3,7 +3,7 @@
   <channel>
     <title>Журнал — LimiNode Lab</title>
     <link>https://liminode.github.io/ru/journal/</link>
-    <description>Статьи LimiNode Lab о программировании, искусственном интеллекте, технологиях, философии, экспериментах и опыте независимой разработки.</description>
+    <description>Статьи LimiNode Lab о программировании, искусственном интеллекте, технологиях и философии. Исследования, эксперименты и опыт разработки.</description>
     <language>ru</language>
     <atom:link href="https://liminode.github.io/ru/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
